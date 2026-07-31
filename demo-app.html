@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/demo-app.css">
+<title>TurnoFácil — Demo App Web</title>
+</head>
+<body>
+
+<div id="login-screen">
+  <div class="login-card">
+    <div class="app-logo">📅</div>
+    <h1>TurnoFácil</h1>
+    <p class="sub">Gestión de turnos para tu negocio</p>
+    <input type="text" placeholder="Usuario" value="demo@turnofacil.com">
+    <input type="password" placeholder="Contraseña" value="••••••••">
+    <button class="login-btn" onclick="login()">Ingresar</button>
+    <p class="hint">Esto es una demo — hacé click en "Ingresar" para explorar</p>
+  </div>
+</div>
+
+<div id="app-shell">
+  <div class="sidebar">
+    <div class="brand">📅 TurnoFácil</div>
+    <div class="nav-item active" data-view="dashboard">📊 Dashboard</div>
+    <div class="nav-item" data-view="turnos">🗓️ Turnos</div>
+    <div class="nav-item" data-view="clientes">👥 Clientes</div>
+    <div class="nav-item" data-view="calendario">📆 Calendario</div>
+    <div class="logout" onclick="logout()">← Salir</div>
+  </div>
+
+  <div class="main">
+    <div class="topbar">
+      <h2 id="view-title">Dashboard</h2>
+      <div class="user"><div class="avatar">DC</div> Dueño del negocio</div>
+    </div>
+
+    <div class="view active" id="view-dashboard">
+      <div class="kpi-row">
+        <div class="kpi"><div class="val">32</div><div class="label">Turnos hoy</div></div>
+        <div class="kpi"><div class="val">128</div><div class="label">Clientes activos</div></div>
+        <div class="kpi"><div class="val">94%</div><div class="label">Ocupación semanal</div></div>
+        <div class="kpi"><div class="val">4</div><div class="label">Cancelaciones</div></div>
+      </div>
+      <div class="table-wrap"><table>
+        <tr><th>Próximo turno</th><th>Cliente</th><th>Servicio</th><th>Estado</th></tr>
+        <tr><td>10:30</td><td>Laura Gómez</td><td>Corte + color</td><td><span class="status ok">Confirmado</span></td></tr>
+        <tr><td>11:15</td><td>Martín Díaz</td><td>Barba</td><td><span class="status pending">Pendiente</span></td></tr>
+        <tr><td>12:00</td><td>Ana Ríos</td><td>Manicura</td><td><span class="status ok">Confirmado</span></td></tr>
+      </table></div>
+    </div>
+
+    <div class="view" id="view-turnos">
+      <div class="view-header">
+        <h3>Todos los turnos</h3>
+        <button class="btn-new">+ Nuevo turno</button>
+      </div>
+      <div class="table-wrap"><table>
+        <tr><th>Fecha</th><th>Cliente</th><th>Servicio</th><th>Estado</th></tr>
+        <tr><td>31/07</td><td>Laura Gómez</td><td>Corte + color</td><td><span class="status ok">Confirmado</span></td></tr>
+        <tr><td>31/07</td><td>Martín Díaz</td><td>Barba</td><td><span class="status pending">Pendiente</span></td></tr>
+        <tr><td>01/08</td><td>Sofía Paz</td><td>Corte</td><td><span class="status cancel">Cancelado</span></td></tr>
+        <tr><td>01/08</td><td>Diego Ruiz</td><td>Color</td><td><span class="status ok">Confirmado</span></td></tr>
+      </table></div>
+    </div>
+
+    <div class="view" id="view-clientes">
+      <div class="view-header">
+        <h3>Clientes</h3>
+        <button class="btn-new">+ Nuevo cliente</button>
+      </div>
+      <div class="table-wrap"><table>
+        <tr><th>Nombre</th><th>Teléfono</th><th>Visitas</th><th>Última visita</th></tr>
+        <tr><td>Laura Gómez</td><td>11-2233-4455</td><td>14</td><td>24/07</td></tr>
+        <tr><td>Martín Díaz</td><td>11-5566-7788</td><td>6</td><td>20/07</td></tr>
+        <tr><td>Ana Ríos</td><td>11-9988-7766</td><td>21</td><td>29/07</td></tr>
+      </table></div>
+    </div>
+
+    <div class="view" id="view-calendario">
+      <h3>Julio 2026</h3>
+      <div class="cal-wrap"><div class="cal-grid">
+        <div class="cal-day"><div class="n">27</div></div>
+        <div class="cal-day"><div class="n">28</div></div>
+        <div class="cal-day"><div class="n">29</div><div class="evt">3 turnos</div></div>
+        <div class="cal-day"><div class="n">30</div><div class="evt">5 turnos</div></div>
+        <div class="cal-day"><div class="n">31</div><div class="evt">Hoy · 8 turnos</div></div>
+        <div class="cal-day"><div class="n">01</div><div class="evt">4 turnos</div></div>
+        <div class="cal-day"><div class="n">02</div></div>
+      </div></div>
+    </div>
+
+  </div>
+</div>
+
+<script src="js/demo-app.js"></script>
+
+</body>
+</html>

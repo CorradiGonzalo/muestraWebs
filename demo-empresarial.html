@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/demo-empresarial.css">
+<title>Consultora Andina — Demo Web Empresarial</title>
+</head>
+<body>
+
+<nav>
+  <div class="logo">🏛️ Consultora Andina</div>
+  <ul id="nav-list">
+    <li><button class="nav-btn active" data-page="inicio">Inicio</button></li>
+    <li><button class="nav-btn" data-page="nosotros">Nosotros</button></li>
+    <li><button class="nav-btn" data-page="servicios">Servicios</button></li>
+    <li><button class="nav-btn" data-page="contacto">Contacto</button></li>
+  </ul>
+  <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">☰</button>
+</nav>
+
+<!-- INICIO -->
+<div class="page active" id="inicio">
+  <div class="hero">
+    <h1>Consultoría estratégica para empresas que quieren crecer con foco</h1>
+    <p>Acompañamos a pymes y empresas medianas en procesos de gestión, finanzas y expansión comercial.</p>
+    <a href="#" class="btn" onclick="goTo('contacto'); return false;">Hablemos de tu empresa</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><h2>+120</h2><p>Empresas asesoradas</p></div>
+    <div class="stat"><h2>15 años</h2><p>De experiencia</p></div>
+    <div class="stat"><h2>98%</h2><p>Clientes satisfechos</p></div>
+  </div>
+  <div class="home-services">
+    <h2>Áreas de trabajo</h2>
+    <p class="sub">Un equipo, distintas especialidades</p>
+    <div class="service-mini">
+      <div>📊 Gestión financiera</div>
+      <div>🚀 Expansión comercial</div>
+      <div>⚙️ Optimización de procesos</div>
+    </div>
+  </div>
+</div>
+
+<!-- NOSOTROS -->
+<div class="page" id="nosotros">
+  <div class="content">
+    <h1>Sobre nosotros</h1>
+    <p>Consultora Andina nace en 2011 con la misión de acercar herramientas de gestión profesional a empresas familiares y pymes de la región. Desde entonces, acompañamos a más de 120 organizaciones en sus procesos de crecimiento.</p>
+    <p>Creemos en el trabajo cercano, los diagnósticos honestos y las soluciones a medida — nada de recetas genéricas.</p>
+    <div class="team">
+      <div><div class="avatar">MC</div><strong>Marcela Cano</strong><p class="team-role">Directora general</p></div>
+      <div><div class="avatar">JP</div><strong>Javier Paz</strong><p class="team-role">Finanzas</p></div>
+      <div><div class="avatar">SL</div><strong>Sofía Luna</strong><p class="team-role">Estrategia comercial</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICIOS -->
+<div class="page" id="servicios">
+  <div class="content">
+    <h1>Servicios</h1>
+    <p>Trabajamos a medida de cada organización, combinando distintas disciplinas según la etapa en la que se encuentre tu empresa.</p>
+    <div class="service-list">
+      <div class="service-item"><div class="num">1</div><div><h3>Diagnóstico de gestión</h3><p>Relevamos procesos, indicadores y estructura para identificar oportunidades de mejora.</p></div></div>
+      <div class="service-item"><div class="num">2</div><div><h3>Planificación financiera</h3><p>Proyecciones, control de costos y estrategias de rentabilidad a mediano plazo.</p></div></div>
+      <div class="service-item"><div class="num">3</div><div><h3>Expansión comercial</h3><p>Definición de nuevos mercados, canales de venta y estrategia comercial.</p></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACTO -->
+<div class="page" id="contacto">
+  <div class="content">
+    <h1>Contacto</h1>
+    <p>Contanos sobre tu empresa y te respondemos en menos de 48hs.</p>
+    <div class="contact-box">
+      <div class="contact-info">
+        <div><strong>Oficina</strong>Av. Libertador 1234, Piso 5 — CABA</div>
+        <div><strong>Teléfono</strong>+54 11 4444-5555</div>
+        <div><strong>Email</strong>contacto@consultoraandina.com</div>
+      </div>
+      <form class="contact-form" onsubmit="return false;">
+        <input type="text" placeholder="Nombre">
+        <input type="email" placeholder="Email">
+        <textarea rows="4" placeholder="Contanos sobre tu empresa"></textarea>
+        <button type="submit">Enviar mensaje</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<footer>Demo de formato "Web Empresarial" — creada por TrinitySystems para fines ilustrativos.</footer>
+
+<script src="js/demo-empresarial.js"></script>
+
+</body>
+</html>

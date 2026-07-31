@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="assets/logo-cropped.png">
+<link rel="stylesheet" href="css/index.css">
+<title>TrinitySystems — Desarrollo de Páginas Web</title>
+</head>
+<body>
+
+<header>
+  <div class="logo">Estudio Web</div>
+  <nav>
+    <ul>
+      <li><a href="#trabajos">Trabajos</a></li>
+      <li><a href="#formatos">Formatos</a></li>
+      <li><a href="#por-que">Por qué elegirnos</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+  <a href="#contacto" class="cta">Pedir presupuesto</a>
+</header>
+
+<div class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-blob b1"></div>
+  <div class="hero-blob b2"></div>
+  <div class="hero-blob b3"></div>
+  <canvas class="hero-canvas" id="hero-canvas"></canvas>
+  <div class="hero-content">
+    <div class="hero-brand">
+      <img src="assets/logo-cropped.png" alt="TrinitySystems">
+      <span class="brand-name">Trinity<span>Systems</span></span>
+    </div>
+    <span class="eyebrow">💻 Desarrollo web a medida</span>
+    <h1>Páginas web <span>profesionales</span> para que tu negocio venda más</h1>
+    <p>Diseño, desarrollo y puesta en marcha de sitios web pensados para convertir visitas en clientes.</p>
+    <div class="actions">
+      <a href="#formatos" class="btn-primary">Ver formatos de web →</a>
+      <a href="#contacto" class="btn-outline">Contactar</a>
+    </div>
+  </div>
+</div>
+
+<section id="trabajos">
+  <div class="section-head">
+    <span class="eyebrow">Portfolio</span>
+    <h2>Algunos trabajos realizados</h2>
+    <p>Proyectos reales entregados a clientes.</p>
+  </div>
+  <div class="work-grid">
+    <a class="work-card" href="https://www.antaressrl.com.ar" target="_blank" rel="noopener">
+      <div class="work-thumb thumb-antares">⚙️</div>
+      <div class="body">
+        <h3>Antares SRL</h3>
+        <p>Sitio institucional para empresa de metalurgia de precisión y carburo de tungsteno, con catálogo de productos por sector industrial.</p>
+        <span class="tag">Web Empresarial</span>
+        <span class="visit">Visitar sitio ↗</span>
+      </div>
+    </a>
+    <a class="work-card" href="https://werk.corradigonzalo9.workers.dev/servicios" target="_blank" rel="noopener">
+      <div class="work-thumb thumb-werk">🏥</div>
+      <div class="body">
+        <h3>WERK SRL</h3>
+        <p>Sitio institucional para empresa de servicios técnicos en equipos de diagnóstico por imágenes, con secciones de servicios, venta y contacto.</p>
+        <span class="tag">Web Empresarial</span>
+        <span class="visit">Visitar sitio ↗</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="formatos" id="formatos">
+  <div class="section-head">
+    <span class="eyebrow">Formatos de sitios web</span>
+    <h2>¿Qué tipo de web necesita tu proyecto?</h2>
+    <p>Tocá cada ejemplo para navegarlo como si fuera una web real y entender las diferencias.</p>
+  </div>
+  <div class="formatos-grid">
+
+    <button class="formato-btn" onclick="openModal('demo-landing.html','Landing Page — Demo')">
+      <div class="formato-preview">
+        <iframe src="demo-landing.html" class="preview-iframe" tabindex="-1"></iframe>
+        <div class="overlay"><span class="play">▶ Ver ejemplo navegable</span></div>
+      </div>
+      <div class="formato-info">
+        <h3>1. Landing Page</h3>
+        <p>Una sola página enfocada en un objetivo: vender un producto, captar leads o promocionar un lanzamiento.</p>
+      </div>
+    </button>
+
+    <button class="formato-btn" onclick="openModal('demo-empresarial.html','Web Empresarial — Demo')">
+      <div class="formato-preview">
+        <iframe src="demo-empresarial.html" class="preview-iframe" tabindex="-1"></iframe>
+        <div class="overlay"><span class="play">▶ Ver ejemplo navegable</span></div>
+      </div>
+      <div class="formato-info">
+        <h3>2. Web Empresarial</h3>
+        <p>Sitio institucional con varias secciones (inicio, nosotros, servicios, contacto) para dar presencia profesional a tu empresa.</p>
+      </div>
+    </button>
+
+    <button class="formato-btn" onclick="openModal('demo-app.html','App Web — Demo')">
+      <div class="formato-preview">
+        <iframe src="demo-app.html" class="preview-iframe" tabindex="-1"></iframe>
+        <div class="overlay"><span class="play">▶ Ver ejemplo navegable</span></div>
+      </div>
+      <div class="formato-info">
+        <h3>3. App Web</h3>
+        <p>Sistema con login y funcionalidades reales (dashboards, gestión de datos) para operar tu negocio online.</p>
+      </div>
+    </button>
+
+  </div>
+</section>
+
+<section id="por-que">
+  <div class="section-head">
+    <span class="eyebrow">Por qué TrinitySystems</span>
+    <h2>Trabajo a medida, sin vueltas</h2>
+    <p>Cada proyecto se piensa según lo que tu negocio realmente necesita.</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-card"><div class="icon">🎯</div><h3>A medida</h3><p>Nada de plantillas genéricas: cada web se diseña según tu marca y objetivo.</p></div>
+    <div class="why-card"><div class="icon">⚡</div><h3>Rápido y claro</h3><p>Procesos simples, comunicación directa y entregas en tiempo y forma.</p></div>
+    <div class="why-card"><div class="icon">📱</div><h3>100% responsive</h3><p>Tu web se ve perfecta en celular, tablet y computadora.</p></div>
+    <div class="why-card"><div class="icon">🤝</div><h3>Acompañamiento</h3><p>Soporte después de la entrega para ajustes y mejoras.</p></div>
+  </div>
+</section>
+
+<section class="contacto" id="contacto">
+  <div class="section-head">
+    <span class="eyebrow">Contacto</span>
+    <h2>Contame sobre tu proyecto</h2>
+    <p>Respondo en menos de 24hs.</p>
+  </div>
+  <div class="contact-methods">
+    <a href="mailto:corradi.gonzalo@gmail.com">✉️ corradi.gonzalo@gmail.com</a>
+    <a href="https://wa.me/5493547521873" target="_blank" rel="noopener">💬 WhatsApp</a>
+    <a href="https://instagram.com/trinitysystems01" target="_blank" rel="noopener">📷 @trinitysystems01</a>
+    <a href="https://www.linkedin.com/search/results/people/?keywords=Gonzalo%20Corradi" target="_blank" rel="noopener">💼 Gonzalo Corradi</a>
+  </div>
+</section>
+
+<footer><img src="assets/logo-cropped.png" alt="TrinitySystems"> © 2026 TrinitySystems — Desarrollo de páginas web.</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal-overlay">
+  <div class="modal-box">
+    <div class="modal-header">
+      <div class="title"><span class="dot"></span> <span id="modal-title">Demo</span></div>
+      <button class="close-btn" onclick="closeModal()">✕</button>
+    </div>
+    <div class="modal-body">
+      <iframe id="modal-iframe" src=""></iframe>
+    </div>
+    <div class="modal-hint">Navegá dentro de este recuadro igual que en una web real — es completamente interactivo.</div>
+  </div>
+</div>
+
+<script src="js/index.js"></script>
+
+</body>
+</html>
